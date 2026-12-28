@@ -7,6 +7,11 @@
         {
           "id": "amarok",
           "name": "Amarok",
+          "articles": {
+            "en": "Volkswagen Amarok",
+            "uk": "Volkswagen Amarok",
+            "ru": "Volkswagen Amarok"
+          },
           "generations": [
             {
               "id": "amarok-i",
@@ -23,6 +28,11 @@
         {
           "id": "arteon",
           "name": "Arteon",
+          "articles": {
+            "en": "Volkswagen Arteon",
+            "uk": "Volkswagen Arteon",
+            "ru": "Volkswagen Arteon"
+          },
           "generations": [
             {
               "id": "arteon-1",
@@ -34,6 +44,11 @@
         {
           "id": "atlas",
           "name": "Atlas / Teramont",
+          "articles": {
+            "en": "Volkswagen Atlas",
+            "uk": "Volkswagen Atlas",
+            "ru": "Volkswagen Teramont"
+          },
           "generations": [
             {
               "id": "atlas-1",
@@ -50,6 +65,11 @@
         {
           "id": "beetle",
           "name": "Beetle / New Beetle",
+          "articles": {
+            "en": "Volkswagen Beetle",
+            "uk": "Volkswagen Käfer",
+            "ru": "Volkswagen Käfer"
+          },
           "generations": [
             {
               "id": "beetle-type-1",
@@ -71,6 +91,11 @@
         {
           "id": "bora",
           "name": "Bora",
+          "articles": {
+            "en": "Volkswagen Bora",
+            "uk": "Volkswagen Bora",
+            "ru": "Volkswagen Bora (1998)"
+          },
           "generations": [
             {
               "id": "bora-1j",
@@ -82,6 +107,11 @@
         {
           "id": "caddy",
           "name": "Caddy",
+          "articles": {
+            "en": "Volkswagen Caddy",
+            "uk": "Volkswagen Caddy",
+            "ru": "Volkswagen Caddy"
+          },
           "generations": [
             {
               "id": "caddy-i",
@@ -113,6 +143,11 @@
         {
           "id": "california",
           "name": "California",
+          "articles": {
+            "en": "Volkswagen California",
+            "uk": "Volkswagen California",
+            "ru": "Volkswagen California"
+          },
           "generations": [
             {
               "id": "california-t3",
@@ -144,6 +179,10 @@
         {
           "id": "caravelle",
           "name": "Caravelle",
+          "articles": {
+            "en": "Volkswagen Caravelle",
+            "ru": "Volkswagen Caravelle"
+          },
           "generations": [
             {
               "id": "caravelle-t3",
@@ -175,6 +214,11 @@
         {
           "id": "corrado",
           "name": "Corrado",
+          "articles": {
+            "en": "Volkswagen Corrado",
+            "uk": "Volkswagen Corrado",
+            "ru": "Volkswagen Corrado"
+          },
           "generations": [
             {
               "id": "corrado-1",
@@ -186,6 +230,11 @@
         {
           "id": "crafter",
           "name": "Crafter",
+          "articles": {
+            "en": "Volkswagen Crafter",
+            "uk": "Volkswagen Crafter",
+            "ru": "Volkswagen Crafter"
+          },
           "generations": [
             {
               "id": "crafter-i",
@@ -202,6 +251,11 @@
         {
           "id": "fox",
           "name": "Fox",
+          "articles": {
+            "en": "Volkswagen Fox",
+            "uk": "Volkswagen Fox",
+            "ru": "Volkswagen Fox"
+          },
           "generations": [
             {
               "id": "fox-1",
@@ -213,6 +267,11 @@
         {
           "id": "golf",
           "name": "Golf",
+          "articles": {
+            "en": "Volkswagen Golf",
+            "uk": "Volkswagen Golf",
+            "ru": "Volkswagen Golf"
+          },
           "generations": [
             {
               "id": "golf-i",
@@ -259,6 +318,11 @@
         {
           "id": "jetta",
           "name": "Jetta",
+          "articles": {
+            "en": "Volkswagen Jetta",
+            "uk": "Volkswagen Jetta",
+            "ru": "Volkswagen Jetta"
+          },
           "generations": [
             {
               "id": "jetta-mk1",
@@ -300,6 +364,11 @@
         {
           "id": "lavida",
           "name": "Lavida",
+          "articles": {
+            "en": "Volkswagen Lavida",
+            "uk": "Volkswagen Lavida",
+            "ru": "Volkswagen Lavida"
+          },
           "generations": [
             {
               "id": "lavida-1",
@@ -316,6 +385,11 @@
         {
           "id": "lt",
           "name": "LT",
+          "articles": {
+            "en": "Volkswagen LT",
+            "uk": "Volkswagen LT",
+            "ru": "Volkswagen LT"
+          },
           "generations": [
             {
               "id": "lt-i",
@@ -332,6 +406,11 @@
         {
           "id": "lupo",
           "name": "Lupo",
+          "articles": {
+            "en": "Volkswagen Lupo",
+            "uk": "Volkswagen Lupo",
+            "ru": "Volkswagen Lupo"
+          },
           "generations": [
             {
               "id": "lupo-1",
@@ -343,6 +422,11 @@
         {
           "id": "magotan",
           "name": "Magotan",
+          "articles": {
+            "en": "Volkswagen Magotan",
+            "uk": "Volkswagen Magotan",
+            "ru": "Volkswagen Magotan"
+          },
           "generations": [
             {
               "id": "magotan-b6",
@@ -369,6 +453,11 @@
         {
           "id": "multivan",
           "name": "Multivan",
+          "articles": {
+            "en": "Volkswagen Transporter",
+            "uk": "Volkswagen Transporter",
+            "ru": "Volkswagen Transporter"
+          },
           "generations": [
             {
               "id": "multivan-t3",
@@ -400,6 +489,11 @@
         {
           "id": "passat",
           "name": "Passat",
+          "articles": {
+            "en": "Volkswagen Passat",
+            "uk": "Volkswagen Passat",
+            "ru": "Volkswagen Passat"
+          },
           "generations": [
             {
               "id": "passat-b1",
@@ -451,6 +545,11 @@
         {
           "id": "phaeton",
           "name": "Phaeton",
+          "articles": {
+            "en": "Volkswagen Phaeton",
+            "uk": "Volkswagen Phaeton",
+            "ru": "Volkswagen Phaeton"
+          },
           "generations": [
             {
               "id": "phaeton-1",
@@ -462,6 +561,11 @@
         {
           "id": "polo",
           "name": "Polo",
+          "articles": {
+            "en": "Volkswagen Polo",
+            "uk": "Volkswagen Polo",
+            "ru": "Volkswagen Polo"
+          },
           "generations": [
             {
               "id": "polo-i",
@@ -498,6 +602,11 @@
         {
           "id": "sagitar",
           "name": "Sagitar",
+          "articles": {
+            "en": "Volkswagen Sagitar",
+            "uk": "Volkswagen Sagitar",
+            "ru": "Volkswagen Sagitar"
+          },
           "generations": [
             {
               "id": "sagitar-1",
@@ -519,6 +628,11 @@
         {
           "id": "scirocco",
           "name": "Scirocco",
+          "articles": {
+            "en": "Volkswagen Scirocco",
+            "uk": "Volkswagen Scirocco",
+            "ru": "Volkswagen Scirocco"
+          },
           "generations": [
             {
               "id": "scirocco-1",
@@ -540,6 +654,11 @@
         {
           "id": "t-cross",
           "name": "T-Cross",
+          "articles": {
+            "en": "Volkswagen T-Cross",
+            "uk": "Volkswagen T-Cross",
+            "ru": "Volkswagen T-Cross"
+          },
           "generations": [
             {
               "id": "t-cross-1",
@@ -551,6 +670,11 @@
         {
           "id": "t-roc",
           "name": "T-Roc",
+          "articles": {
+            "en": "Volkswagen T-Roc",
+            "uk": "Volkswagen T-Roc",
+            "ru": "Volkswagen T-Roc"
+          },
           "generations": [
             {
               "id": "t-roc-1",
@@ -567,6 +691,11 @@
         {
           "id": "taigo",
           "name": "Taigo",
+          "articles": {
+            "en": "Volkswagen Taigo",
+            "uk": "Volkswagen Taigo",
+            "ru": "Volkswagen Taigo"
+          },
           "generations": [
             {
               "id": "taigo-1",
@@ -578,6 +707,11 @@
         {
           "id": "tayron",
           "name": "Tayron",
+          "articles": {
+            "en": "Volkswagen Tayron",
+            "uk": "Volkswagen Tayron",
+            "ru": "Volkswagen Tayron"
+          },
           "generations": [
             {
               "id": "tayron-china",
@@ -594,6 +728,11 @@
         {
           "id": "tiguan",
           "name": "Tiguan",
+          "articles": {
+            "en": "Volkswagen Tiguan",
+            "uk": "Volkswagen Tiguan",
+            "ru": "Volkswagen Tiguan"
+          },
           "generations": [
             {
               "id": "tiguan-1",
@@ -615,6 +754,11 @@
         {
           "id": "touareg",
           "name": "Touareg",
+          "articles": {
+            "en": "Volkswagen Touareg",
+            "uk": "Volkswagen Touareg",
+            "ru": "Volkswagen Touareg"
+          },
           "generations": [
             {
               "id": "touareg-1",
@@ -636,6 +780,11 @@
         {
           "id": "transporter",
           "name": "Transporter",
+          "articles": {
+            "en": "Volkswagen Transporter",
+            "uk": "Volkswagen Transporter",
+            "ru": "Volkswagen Transporter"
+          },
           "generations": [
             {
               "id": "transporter-t1",
@@ -677,6 +826,11 @@
         {
           "id": "up",
           "name": "Up!",
+          "articles": {
+            "en": "Volkswagen Up",
+            "uk": "Volkswagen up!",
+            "ru": "Volkswagen up!"
+          },
           "generations": [
             {
               "id": "up-1",

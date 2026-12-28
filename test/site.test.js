@@ -1,11 +1,11 @@
 const assert = require("node:assert/strict");
-const { access, mkdir, mkdtemp, readFile, rm, rmdir, unlink, writeFile } = require("node:fs/promises");
+const { access, mkdir, mkdtemp, readFile, rm, writeFile } = require("node:fs/promises");
 const os = require("node:os");
 const path = require("node:path");
 const { after, before, test } = require("node:test");
 const vm = require("node:vm");
 const build = require("../build");
-const { buildCatalog } = require("../catalog");
+const { buildCatalog, buildRare } = require("../catalog");
 const app = require("../server");
 
 let dist;
@@ -51,69 +51,114 @@ test("logo is a transparent WebP image", async () => {
 });
 
 test("photos are ordered, and WebP wins over other formats", async () => {
-  const directory = path.join(__dirname, "..", "public", "images", "cars", "golf", "golf-v");
-  const created = [];
-  const createdDirectory = await mkdir(directory, { recursive: true });
+  const images = await mkdtemp(path.join(os.tmpdir(), "vwcatalog-images-"));
+  const directory = path.join(images, "golf", "golf-v");
   try {
-    for (const name of ["3.png", "2.jpg", "1.jpg", "1.webp", "5.webp", "note.txt"]) {
-      await writeFile(path.join(directory, name), name, { flag: "wx" });
-      created.push(name);
-    }
-    const golf = (await buildCatalog()).find((model) => model.id === "golf");
+    await mkdir(directory, { recursive: true });
+    for (const name of ["3.png", "2.jpg", "1.jpg", "1.webp", "5.webp", "note.txt"]) await writeFile(path.join(directory, name), name);
+    const golf = (await buildCatalog(images)).find((model) => model.id === "golf");
     assert.deepEqual(golf.generations.find(({ id }) => id === "golf-v").photos.map(({ url }) => url), [
       "images/cars/golf/golf-v/1.webp",
       "images/cars/golf/golf-v/2.jpg",
       "images/cars/golf/golf-v/3.png"
     ]);
+    assert.equal(golf.cover, "images/cars/golf/golf-v/1.webp");
   } finally {
-    for (const name of created) await unlink(path.join(directory, name));
-    if (createdDirectory) await rmdir(directory);
+    await rm(images, { recursive: true, force: true });
   }
 });
 
-async function loadWikipedia(fetch) {
-  const context = vm.createContext({ AbortSignal, URLSearchParams, fetch });
-  vm.runInContext(await readFile(path.join(dist, "wikipedia.js"), "utf8"), context);
-  return context.getWikipediaSummary;
+async function loadScripts(names, exported, globals = {}) {
+  const context = vm.createContext({ AbortSignal, URLSearchParams, ...globals });
+  const sources = await Promise.all(names.map((name) => readFile(path.join(dist, name), "utf8")));
+  return vm.runInContext(`${sources.join("\n")}\n;(${exported})`, context);
 }
 
-const article = (title, language) => Response.json({
-  title,
-  extract: `About ${title}`,
-  content_urls: { desktop: { page: `https://${language}.wikipedia.org/wiki/${title}` } }
+const article = (title, language, extract = `About ${title}`) => Response.json({
+  query: { pages: [{ title, extract, fullurl: `https://${language}.wikipedia.org/wiki/${title}` }] }
 });
+const missing = () => Response.json({ query: { pages: [{ title: "x", missing: true }] } });
 
-test("overview uses the selected language and is requested once", async () => {
+test("article uses the title from the catalog and is requested once", async () => {
   const requests = [];
-  const getSummary = await loadWikipedia(async (url) => {
-    requests.push(url);
-    return article("Volkswagen Golf", "uk");
-  });
-  const golf = { id: "golf", name: "Golf" };
-  const summary = await getSummary(golf, "uk");
-  await getSummary(golf, "uk");
-  assert.equal(summary.extract, "About Volkswagen Golf");
-  assert.equal(summary.language, "uk");
-  assert.equal(summary.license, "CC BY-SA");
-  assert.deepEqual(requests, ["https://uk.wikipedia.org/api/rest_v1/page/summary/Volkswagen_Golf"]);
+  const getArticle = await loadScripts(["articles.js"], "getArticle", { fetch: async (url) => {
+    requests.push(new URL(url));
+    return article("Volkswagen Käfer", "uk");
+  } });
+  const beetle = { id: "beetle", name: "Beetle / New Beetle", articles: { uk: "Volkswagen Käfer" } };
+  const loaded = await getArticle(beetle, "uk");
+  await getArticle(beetle, "uk");
+  assert.equal(loaded.language, "uk");
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].hostname, "uk.wikipedia.org");
+  assert.equal(requests[0].searchParams.get("titles"), "Volkswagen Käfer");
 });
 
-test("overview falls back to search and then to English", async () => {
-  const getSummary = await loadWikipedia(async (url) => {
-    if (url.startsWith("https://uk.") && url.includes("list=search")) return Response.json({ query: { search: [] } });
-    if (url.startsWith("https://en.")) return article("Volkswagen Fox", "en");
-    return new Response("", { status: 404 });
-  });
-  assert.equal((await getSummary({ id: "fox", name: "Fox" }, "uk")).language, "en");
+test("article is split into sections without references and empty headings", async () => {
+  const parseSections = await loadScripts(["articles.js"], "parseSections");
+  const sections = parseSections("Intro.\n\n== Golf I ==\nText.\n=== Table ===\n=== GTI ===\nFast.\n== Empty ==\n== Примітки ==\nNote.");
+  assert.deepEqual(JSON.parse(JSON.stringify(sections)), [
+    { title: "", blocks: [{ type: "p", text: "Intro." }] },
+    { title: "Golf I", blocks: [{ type: "p", text: "Text." }, { type: "h", text: "GTI" }, { type: "p", text: "Fast." }] }
+  ]);
 });
 
-test("missing overview is reported and can be retried", async () => {
+test("article falls back to English", async () => {
+  const getArticle = await loadScripts(["articles.js"], "getArticle", {
+    fetch: async (url) => (url.startsWith("https://uk.") ? missing() : article("Volkswagen Caravelle", "en"))
+  });
+  assert.equal((await getArticle({ id: "caravelle", name: "Caravelle" }, "uk")).language, "en");
+});
+
+test("missing article is reported and can be retried", async () => {
   let online = false;
-  const getSummary = await loadWikipedia(async () => (online ? article("Volkswagen Lupo", "en") : new Response("", { status: 404 })));
+  const getArticle = await loadScripts(["articles.js"], "getArticle", { fetch: async () => (online ? article("Volkswagen Lupo", "en") : missing()) });
   const lupo = { id: "lupo", name: "Lupo" };
-  await assert.rejects(getSummary(lupo, "ru"), /No Wikipedia overview/);
+  await assert.rejects(getArticle(lupo, "ru"), /No Wikipedia article/);
   online = true;
-  assert.equal((await getSummary(lupo, "ru")).title, "Volkswagen Lupo");
+  assert.equal((await getArticle(lupo, "ru")).title, "Volkswagen Lupo");
+});
+
+test("every model has an article title", async () => {
+  for (const model of await buildCatalog()) assert.ok(model.articles?.en, model.id);
+});
+
+test("rare models are complete and point to existing generations", async () => {
+  const rare = JSON.parse(await readFile(path.join(dist, "rare.json"), "utf8"));
+  assert.deepEqual(rare, JSON.parse(JSON.stringify(await buildRare())));
+  assert.deepEqual(rare.slice(0, 2).map(({ id }) => id), ["touareg-r50", "passat-r36"]);
+  assert.equal(new Set(rare.map(({ id }) => id)).size, rare.length);
+  const generations = (await buildCatalog()).flatMap((model) => model.generations.map(({ id }) => `${model.id}/${id}`));
+  for (const model of rare) {
+    assert.ok(model.name && model.years && model.engine && model.power && model.source, model.id);
+    assert.deepEqual(["en", "uk", "ru"].map((language) => model.text[language].length), [2, 2, 2], model.id);
+    if (model.base) assert.ok(generations.includes(model.base), model.base);
+    for (const { url } of model.photos) await access(path.join(dist, url));
+  }
+});
+
+test("models made for other markets are marked", async () => {
+  const foreign = (await buildCatalog()).filter((model) => model.foreign).map(({ id }) => id);
+  assert.deepEqual(foreign.sort(), ["atlas", "lavida", "magotan", "sagitar"]);
+});
+
+test("popular models come first", async () => {
+  assert.deepEqual((await buildCatalog()).slice(0, 3).map(({ id }) => id), ["passat", "golf", "touareg"]);
+});
+
+test("every credit belongs to a photo and names its author, license, and source", async () => {
+  const credits = require("../data/photo-credits.json");
+  for (const [file, credit] of Object.entries(credits)) {
+    await access(path.join(dist, "images", "cars", file));
+    assert.ok(credit.author && credit.license && credit.source, file);
+  }
+});
+
+test("all languages have the same texts", async () => {
+  const translations = await loadScripts(["i18n.js"], "translations");
+  const keys = (language) => Object.keys(translations[language]).sort().join();
+  assert.equal(keys("uk"), keys("en"));
+  assert.equal(keys("ru"), keys("en"));
 });
 
 test("local server serves the page and the catalog", async () => {
@@ -132,38 +177,19 @@ test("local server serves the page and the catalog", async () => {
 
 test("the built page has all controls and uses relative paths", async () => {
   const html = await readFile(path.join(dist, "index.html"), "utf8");
-  assert.match(html, /VWCatalog/);
-  assert.match(html, /id="language-select"/);
-  assert.match(html, /class="support-button"/);
-  assert.match(html, /id="support-button"/);
-  assert.match(html, /data-i18n-aria="supportCreator"/);
-  assert.match(html, /data-i18n="supportCreator">Support creator/);
-  assert.match(html, /id="support-dialog"/);
-  assert.match(html, /id="support-amount" type="number" min="1"/);
-  assert.match(html, /data-i18n="paymentComingSoon"/);
-  assert.match(html, /value="en">English/);
-  assert.match(html, /value="uk">Українська/);
-  assert.match(html, /value="ru">Русский/);
-  assert.match(html, /id="language-trigger"/);
-  assert.match(html, /id="language-menu"/);
-  assert.match(html, /data-language-option="en"/);
-  assert.match(html, /data-language-option="uk"/);
-  assert.match(html, /data-language-option="ru"/);
-  assert.match(html, /id="vehicle-search-form"/);
-  assert.match(html, /<select id="model-select"/);
-  assert.match(html, /<select id="generation-select"/);
-  assert.match(html, /class="site-nav"/);
-  assert.match(html, /class="hero-cta" href="#model-finder"/);
-  assert.match(html, /data-i18n="generation">Generation/);
-  assert.match(html, /class="hero-vehicle" src="images\/vw-phaeton\.webp"/);
-  assert.doesNotMatch(html, /<datalist|id="vehicle-search"|id="vehicle-select"/);
-  assert.match(html, /src="vehicles\.js"/);
-  assert.match(html, /src="wikipedia\.js"/);
+  for (const id of ["main", "language-button", "language-list", "site-footer"]) {
+    assert.match(html, new RegExp(`id="${id}"`));
+  }
+  assert.match(html, /data-language="en" lang="en">English/);
+  assert.match(html, /data-language="uk" lang="uk">Українська/);
+  assert.match(html, /data-language="ru" lang="ru">Русский/);
+  assert.match(html, /data-i18n="disclaimer"/);
   assert.doesNotMatch(html, /(?:src|href)="\//);
-  assert.doesNotMatch(html, /page-wheel|wheel-grid|wheel-search/);
-  assert.equal((html.match(/class="brand-mark" src="images\/vwlogo\.webp"/g) || []).length, 2);
-  assert.match(html, /VW<span class="brand-accent">Catalog<\/span>/);
-  assert.doesNotMatch(html, /VWwheelCatalog/);
-  assert.match(html, /data-i18n="independentDisclaimer"/);
-  assert.doesNotMatch(html, /how-it-works|how-section/);
+  for (const [, file] of html.matchAll(/(?:src|href)="([^"#]+)"/g)) await access(path.join(dist, file));
+});
+
+test("page texts used in the markup are translated", async () => {
+  const html = await readFile(path.join(dist, "index.html"), "utf8");
+  const translations = await loadScripts(["i18n.js"], "translations");
+  for (const [, key] of html.matchAll(/data-i18n(?:-aria)?="([^"]+)"/g)) assert.ok(translations.en[key], key);
 });

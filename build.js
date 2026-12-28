@@ -1,7 +1,7 @@
 // Creates the static site in dist/: npm run build
 const path = require("node:path");
 const { cp, rm, writeFile } = require("node:fs/promises");
-const { buildCatalog } = require("./catalog");
+const { buildCatalog, buildRare } = require("./catalog");
 
 const publicDirectory = path.join(__dirname, "public");
 
@@ -12,6 +12,7 @@ async function build(outputDirectory = path.join(__dirname, "dist")) {
     filter: (source) => !path.basename(source).startsWith(".")
   });
   await writeFile(path.join(outputDirectory, "catalog.json"), JSON.stringify(await buildCatalog()));
+  await writeFile(path.join(outputDirectory, "rare.json"), JSON.stringify(await buildRare()));
 }
 
 if (require.main === module) {

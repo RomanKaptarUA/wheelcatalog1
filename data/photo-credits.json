@@ -1,0 +1,650 @@
+{
+  "atlas/atlas-1/1.webp": {
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Atlas_SE,_front_3.24.23.jpg"
+  },
+  "atlas/atlas-2/1.webp": {
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Atlas_IMG_2146.jpg"
+  },
+  "beetle/beetle-type-1/1.webp": {
+    "author": "Andrzej O",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Krakow_Zwierzyniec_Garbus.jpg"
+  },
+  "beetle/beetle-new/1.webp": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg"
+  },
+  "beetle/beetle-a5/1.webp": {
+    "author": "Zinnsoldat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_New_Beatle,_Odessa,_2020.jpg"
+  },
+  "caddy/caddy-i/1.webp": {
+    "author": "Jeremy from Sydney, Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1988_Volkswagen_Caddy_(Type_148)_utility_(27473696625)_(cropped).jpg"
+  },
+  "caddy/caddy-ii/1.webp": {
+    "author": "Rudolf Stricker",
+    "license": "Attribution",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caddy_II_front_20090329.jpg"
+  },
+  "caddy/caddy-iii/1.webp": {
+    "author": "M 93",
+    "license": "Attribution",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caddy_Life_III_1.6_front_20100928.jpg"
+  },
+  "caddy/caddy-iv/1.webp": {
+    "author": "Dmitry G",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caddy_in_Tallinn.JPG"
+  },
+  "caddy/caddy-v/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_V_IMG_3833.jpg"
+  },
+  "california/california-t3/1.webp": {
+    "author": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T3_California.jpg"
+  },
+  "california/california-t4/1.webp": {
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Volkswagen_Eurovan_Westfalia,_Front_Left,_08-03-2021.jpg"
+  },
+  "california/california-t5/1.webp": {
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_California_Europe_2.0_TDI_(T5,_Facelift)_%E2%80%93_Frontansicht,_30._Juli_2011,_Mettmann.jpg"
+  },
+  "california/california-t6/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_California_Beach_Edition_2.0_TDI_4Motion_(T6.1)_%E2%80%93_f_06062021.jpg"
+  },
+  "california/california-t7/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_California_Beach_Tour_(T7)_%E2%80%93_f_01012025.jpg"
+  },
+  "caravelle/caravelle-t5/1.webp": {
+    "author": "M 93",
+    "license": "Attribution",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caravelle_TDI_(T5)_Facelift_front_20100515.jpg"
+  },
+  "caravelle/caravelle-t6/1.webp": {
+    "author": "crash71100",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Caravelle_Russia_plate_(48591005557).jpg"
+  },
+  "caravelle/caravelle-t7/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Caravelle_IMG_7025.jpg"
+  },
+  "caravelle/caravelle-t4/1.webp": {
+    "author": "Rudolf Stricker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_T4_front_20080215.jpg"
+  },
+  "crafter/crafter-i/1.webp": {
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Crafter_2.0_TDI_(Facelift)_%E2%80%93_Frontansicht,_9._Juli_2012,_Velbert.jpg"
+  },
+  "crafter/crafter-ii/1.webp": {
+    "author": "Stiopa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stiopa-VW_Crafter_4motion.jpg"
+  },
+  "lavida/lavida-1/1.webp": {
+    "author": "drnan tu from Shenzhen, China;cropped by uploader Mr.choppers",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Lavida_(1st_generation).jpg"
+  },
+  "lavida/lavida-2/1.webp": {
+    "author": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_SAIC-Volkswagen_Lavida_(front).jpg"
+  },
+  "lt/lt-ii/1.webp": {
+    "author": "VKras",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_LT35;_Dnipro,_Ukraine;_21.09.2019.jpg"
+  },
+  "magotan/magotan-b6/1.webp": {
+    "author": "Navigator84",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Magotan_B6_China_2012-04-15.jpg"
+  },
+  "magotan/magotan-b7/1.webp": {
+    "author": "Navigator84",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Magotan_B7L_China_2012-05-06.jpg"
+  },
+  "magotan/magotan-b8/1.webp": {
+    "author": "Navigator84",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Magotan_B8L_China_2017-03-30.jpg"
+  },
+  "magotan/magotan-b9/1.webp": {
+    "author": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Magotan_III_006_(cropped).jpg"
+  },
+  "multivan/multivan-t3/1.webp": {
+    "author": "BlackMizi",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_T3_Multivan_Syncro.JPG"
+  },
+  "multivan/multivan-t4/1.webp": {
+    "author": "User Ermel on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_T4_Multivan_Allstar.jpg"
+  },
+  "multivan/multivan-t5/1.webp": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Multivan_(7H_MY11)_Comfortline_2.0_BiTDI_van_(2015-08-07)_01.jpg"
+  },
+  "multivan/multivan-t6/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Multivan_2.0_TDI_Trendline_(T6)_%E2%80%93_Frontansicht,_11._November_2018,_D%C3%BCsseldorf.jpg"
+  },
+  "multivan/multivan-t7/1.webp": {
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_IMG_8317.jpg"
+  },
+  "sagitar/sagitar-1/1.webp": {
+    "author": "Navigator84",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Sagitar_02_China_2012-04-15.JPG"
+  },
+  "sagitar/sagitar-2/1.webp": {
+    "author": "Navigator84",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Sagitar_II_facelift_02_China_2015-04-20.jpg"
+  },
+  "sagitar/sagitar-3/1.webp": {
+    "author": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_FAW-Volkswagen_Sagitar_(front).jpg"
+  },
+  "scirocco/scirocco-1/1.webp": {
+    "author": "Sirocco81 at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver_VW_Scirocco_I.jpg"
+  },
+  "scirocco/scirocco-2/1.webp": {
+    "author": "Pitak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vw_scirocco_jaslo.JPG"
+  },
+  "scirocco/scirocco-3/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg"
+  },
+  "t-roc/t-roc-1/1.webp": {
+    "author": "Koefbac",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samoch%C3%B3d_osobowy_Volkswagen_T-Roc_na_lawecie_samochodowej_w_Poznaniu_-_lipiec_2023.jpg"
+  },
+  "t-roc/t-roc-2/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_T-Roc_1.5_eTSI_Style_(II)_%E2%80%93_f_05052026.jpg"
+  },
+  "tayron/tayron-china/1.webp": {
+    "author": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_FAW-Volkswagen_Tayron_380_TSI_(front).jpg"
+  },
+  "tiguan/tiguan-1/1.webp": {
+    "author": "M 93",
+    "license": "Attribution",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_2.0_TDI_front_20100801.jpg"
+  },
+  "tiguan/tiguan-2/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_2.0_TSI_BlueMotion_Technology_4MOTION_Sound_(II)_%E2%80%93_Frontansicht,_24._Dezember_2017,_D%C3%BCsseldorf.jpg"
+  },
+  "tiguan/tiguan-3/1.webp": {
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg"
+  },
+  "touareg/touareg-1/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Touareg_V6_Sport_Automatic_3.2_Front.jpg"
+  },
+  "touareg/touareg-3/1.webp": {
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_(2023)_IMG_2080.jpg"
+  },
+  "transporter/transporter-t1/1.webp": {
+    "author": "ONordsieck 23:22, 10. Apr. 2008 (CEST)",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW-T1b-Bus-Normalausf%C3%BChrung-Fr.jpg"
+  },
+  "transporter/transporter-t2/1.webp": {
+    "author": "KGC626",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T2_Passenger_Van.jpg"
+  },
+  "transporter/transporter-t5/1.webp": {
+    "author": "Lukas 3z",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Transporter_T5_w_Krakowie_(2).jpg"
+  },
+  "arteon/arteon-1/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Arteon_2.0.jpg"
+  },
+  "bora/bora-1j/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Bora_S_TDi_1.9_Front.jpg"
+  },
+  "caravelle/caravelle-t3/1.webp": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1984-1986_Volkswagen_Caravelle_(253)_CL_van_(2015-12-07)_01.jpg"
+  },
+  "corrado/corrado-1/1.webp": {
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg"
+  },
+  "fox/fox-1/1.webp": {
+    "author": "NaBUru38",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Fox_2015_in_Punta_del_Este_01.JPG"
+  },
+  "golf/golf-i/1.webp": {
+    "author": "Kazuyanagae",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_(cropped).jpg"
+  },
+  "golf/golf-ii/1.webp": {
+    "author": "KGC626",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Golf_II_Memphis.jpg"
+  },
+  "golf/golf-iii/1.webp": {
+    "author": "KGC626",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Golf_GTI_Mk3.jpg"
+  },
+  "golf/golf-iv/1.webp": {
+    "author": "Harvey Bold",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Golf_Match_-_1390cc_1.4_(75PS)_Petrol_-_Reflex_Silver_-_02-2025,_Front.jpg"
+  },
+  "golf/golf-vi/1.webp": {
+    "author": "M 93",
+    "license": "Attribution",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg"
+  },
+  "golf/golf-vii/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg"
+  },
+  "golf/golf-viii/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+  },
+  "jetta/jetta-mk1/1.webp": {
+    "author": "Rutger van der Maar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1983_Volkswagen_Jetta_1.3_C_front.jpg"
+  },
+  "jetta/jetta-mk2/1.webp": {
+    "author": "User Bcirker on en.wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:JettaMkII.JPG"
+  },
+  "jetta/jetta-mk3/1.webp": {
+    "author": "Tulio Bertorini",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Vento_of_Policja_in_Krak%C3%B3w.jpg"
+  },
+  "jetta/jetta-mk4/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Bora_S_TDi_1.9_Front.jpg"
+  },
+  "jetta/jetta-mk5/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Jetta_SE_TDi_105_Automatic_1.9_(K_29).jpg"
+  },
+  "jetta/jetta-mk6/1.webp": {
+    "author": "KGC626",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Jetta_Mk6(A6).jpg"
+  },
+  "jetta/jetta-mk7/1.webp": {
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Jetta_1.4T_R-Line_in_Haba%C3%B1ero_Orange_Metallic,_front_right.jpg"
+  },
+  "lupo/lupo-1/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Lupo_E_1.0_Front_(1).jpg"
+  },
+  "passat/passat-b1/1.webp": {
+    "author": "Sven Storbeck",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Vw_passat_b1_v_sst.jpg"
+  },
+  "passat/passat-b2/1.webp": {
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gliwice_VW_Passat_1.jpg"
+  },
+  "passat/passat-b3/1.webp": {
+    "author": "Raf24~commonswiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_kombi,_WAW.jpg"
+  },
+  "passat/passat-b4/1.webp": {
+    "author": "Rudolf Stricker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Passat_front_20080313.jpg"
+  },
+  "passat/passat-b9/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg"
+  },
+  "polo/polo-i/1.webp": {
+    "author": "Bruno Kussler Marques",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Mk1.jpg"
+  },
+  "polo/polo-ii/1.webp": {
+    "author": "Grzegorz W. Tężycki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW-POLO-II-120901.jpg"
+  },
+  "polo/polo-6n/1.webp": {
+    "author": "Koefbac",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Zielony_volkswagen_polo_na_ulicy_Obrzyca_na_osiedlu_Piastowskim_w_Poznaniu_-_grudzie%C5%84_2024.jpg"
+  },
+  "polo/polo-9n/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Polo_E_1.2_Front.jpg"
+  },
+  "polo/polo-6r/1.webp": {
+    "author": "Lukas 3z",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Volkswagen_CrossPolo_II_in_Krak%C3%B3w_(1).jpg"
+  },
+  "polo/polo-aw/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_1.0_Front.jpg"
+  },
+  "t-cross/t-cross-1/1.webp": {
+    "author": "Raf24~commonswiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Cross,_PIA.jpg"
+  },
+  "taigo/taigo-1/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Taigo_1X7A0350.jpg"
+  },
+  "tayron/tayron-global/1.webp": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Tayron_1.5_eTSI_Elegance_%E2%80%93_f_28022026.jpg"
+  },
+  "transporter/transporter-t3/1.webp": {
+    "author": "KGC626",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_T3_Syncro.jpg"
+  },
+  "transporter/transporter-t4/1.webp": {
+    "author": "Pitak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Transporter_t4_rusty_jaslo.jpg"
+  },
+  "transporter/transporter-t6/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Transporter_T28_Highline_TDi_2.0_Front.jpg"
+  },
+  "transporter/transporter-t7/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Transporter_DSC_9339.jpg"
+  },
+  "up/up-1/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Take_UP!_1.0.jpg"
+  },
+  "lt/lt-i/1.webp": {
+    "author": "Pitak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_LT31_Jas%C5%82o_(1).JPG"
+  },
+  "phaeton/phaeton-1/2.webp": {
+    "author": "Bewibble at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_VW_Phaeton.jpg"
+  },
+  "rare/touareg-r50/1.webp": {
+    "author": "Bread57",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Touareg_R50.jpg"
+  },
+  "rare/touareg-r50/2.webp": {
+    "author": "Lemon3",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Touareg_R50.jpg"
+  },
+  "rare/passat-r36/2.webp": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Passat_(3C)_R36_4MOTION_sedan_(2010-07-19)_01.jpg"
+  },
+  "rare/golf-r32-iv/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_IV_R32_Classic-Days_2022_DSC_0035.jpg"
+  },
+  "rare/golf-r32-v/1.webp": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Golf_R32_Front.jpg"
+  },
+  "rare/beetle-rsi/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_New_Beetle_RSi_Classic-Days_2022_DSC_0037.jpg"
+  },
+  "rare/golf-rallye/1.webp": {
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Rallye_Golf,_Techno_Classica_2018,_Essen_(IMG_9018).jpg"
+  },
+  "rare/golf-g60-limited/1.webp": {
+    "author": "ItsGrimUpNorth at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Golf2_g60ltd_front.JPG"
+  },
+  "rare/golf-country/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Country_Classic-Days_2022_IMG_7165.jpg"
+  },
+  "rare/golf-gti-w12/1.webp": {
+    "author": "Bruno Kussler Marques",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_GTI_W12_650_Concept_-_7618301436.jpg"
+  },
+  "rare/xl1/1.webp": {
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_XL1.jpg"
+  },
+  "rare/polo-r-wrc/1.webp": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_R_WRC_Street_IMG_8226.jpg"
+  },
+  "rare/sp2/1.webp": {
+    "author": "Benutzer:Brunswyk",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:VW-SP2_Frontansicht_Brunswyk_(2012).JPG"
+  },
+  "rare/polo-g40/1.webp": {
+    "author": "Hagen Wieland",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polo_2_G40_Front.jpg"
+  },
+  "rare/w12-nardo/1.webp": {
+    "author": "Lebubu93",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_W12_Nardo_2001.jpg"
+  },
+  "golf/golf-v/2.webp": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg"
+  },
+  "rare/phaeton/2.webp": {
+    "author": "Bewibble at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_VW_Phaeton.jpg"
+  }
+}

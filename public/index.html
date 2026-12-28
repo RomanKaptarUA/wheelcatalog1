@@ -3,122 +3,54 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="Discover Volkswagen models, generations, features, advantages, and trade-offs." data-i18n-content="pageDescription">
-    <title data-i18n="pageTitle">VWCatalog — Volkswagen model guide</title>
+    <meta name="theme-color" content="#161616">
+    <meta name="description" content="An encyclopedia of Volkswagen cars: models, generations, history, strengths, and trade-offs.">
+    <title>VWCatalog — Volkswagen encyclopedia</title>
+    <link rel="icon" href="images/vwlogo.webp">
     <link rel="stylesheet" href="styles.css">
-    <script src="wikipedia.js" defer></script>
-    <script src="vehicles.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="articles.js" defer></script>
+    <script src="app.js" defer></script>
   </head>
   <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".52" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".42"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4d52"/><stop offset="1" stop-color="#17181a"/></linearGradient>
+    </svg>
+
     <header class="site-header">
-      <a class="brand" href="./" aria-label="VWCatalog — home">
-        <img class="brand-mark" src="images/vwlogo.webp" alt="" aria-hidden="true">
-        <span>VW<span class="brand-accent">Catalog</span></span>
+      <a class="brand" href="#/" aria-label="VWCatalog — home" data-i18n-aria="home">
+        VWCatalog
       </a>
-      <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="navAria">
-        <a href="#model-finder" data-i18n="navModels">Models</a>
-        <a href="#site-footer" data-i18n="navAbout">About this guide</a>
+      <nav aria-label="Main navigation" data-i18n-aria="mainNav">
+        <a href="#/models" data-i18n="navModels">Models</a>
+        <a href="#/era">2000–2010</a>
+        <a id="about-link" href="#site-footer" data-i18n="navAbout">About</a>
       </nav>
       <div class="header-actions">
-        <button id="support-button" class="support-button" type="button" aria-label="Support creator" data-i18n-aria="supportCreator">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
-          <span data-i18n="supportCreator">Support creator</span>
-        </button>
-        <div class="language-control">
-          <span class="language-label" data-i18n="languageLabel">Language</span>
-          <select id="language-select" hidden aria-hidden="true" tabindex="-1">
-            <option value="en">English</option>
-            <option value="uk">Українська</option>
-            <option value="ru">Русский</option>
-          </select>
-          <button id="language-trigger" class="language-trigger" type="button" aria-label="Language" data-i18n-aria="languageLabel" aria-haspopup="true" aria-expanded="false" aria-controls="language-menu">
-            <span id="language-current-flag" class="language-flag" aria-hidden="true"></span>
-            <span id="language-current-name">English</span>
-            <svg class="language-chevron" aria-hidden="true" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+        <div id="language" class="language">
+          <button id="language-button" type="button" aria-expanded="false" aria-controls="language-list">
+            <span class="visually-hidden" data-i18n="language">Language</span>
+            <span id="language-name">English</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </button>
-          <div id="language-menu" class="language-menu" role="group" aria-label="Choose language" data-i18n-aria="languageLabel" hidden>
-            <button type="button" class="language-option" data-language-option="en">
-              <span class="language-flag" data-flag="en" aria-hidden="true"></span><span>English</span>
-            </button>
-            <button type="button" class="language-option" data-language-option="uk">
-              <span class="language-flag" data-flag="uk" aria-hidden="true"></span><span>Українська</span>
-            </button>
-            <button type="button" class="language-option" data-language-option="ru">
-              <span class="language-flag" data-flag="ru" aria-hidden="true"></span><span>Русский</span>
-            </button>
-          </div>
+          <ul id="language-list" hidden>
+            <li><button type="button" data-language="en" lang="en">English</button></li>
+            <li><button type="button" data-language="uk" lang="uk">Українська</button></li>
+            <li><button type="button" data-language="ru" lang="ru">Русский</button></li>
+          </ul>
         </div>
       </div>
     </header>
 
-    <dialog id="support-dialog" class="support-dialog" aria-labelledby="support-dialog-title">
-      <div class="support-dialog-heading">
-        <h2 id="support-dialog-title" data-i18n="supportCreator">Support creator</h2>
-        <button id="support-dialog-close" class="support-dialog-close" type="button" aria-label="Close" data-i18n-aria="closeSupport">×</button>
-      </div>
-      <label class="support-amount-label" for="support-amount" data-i18n="supportAmount">Donation amount (UAH)</label>
-      <div class="support-amount-field">
-        <input id="support-amount" type="number" min="1" step="1" inputmode="decimal" placeholder="100" aria-label="Donation amount (UAH)" data-i18n-aria="supportAmount">
-        <span aria-hidden="true">₴</span>
-      </div>
-      <button class="support-pay-button" type="button" disabled data-i18n="paymentComingSoon">Payment setup will be added later</button>
-    </dialog>
-
-    <main>
-      <section class="hero">
-        <img class="hero-vehicle" src="images/vw-phaeton.webp" alt="" aria-hidden="true">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="heroEyebrow">THE VOLKSWAGEN MODEL GUIDE</span></p>
-          <h1 data-i18n-html="heroHeadline">Get to know<br>your next<br><span class="headline-accent">Volkswagen</span><span class="title-period">.</span></h1>
-          <p class="hero-description" data-i18n="heroDescription">Explore Volkswagen models, generations, key facts, strengths, and trade-offs.</p>
-          <a class="hero-cta" href="#model-finder"><span data-i18n="heroCta">Explore models</span><span aria-hidden="true">↓</span></a>
-        </div>
-        <span class="hero-caption" data-i18n="heroCaption">A guide made for people who love Volkswagen.</span>
-      </section>
-
-      <section id="model-finder" class="finder-section model-finder" aria-labelledby="finder-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="catalogEyebrow">MODEL LIBRARY</p>
-            <h2 id="finder-title" data-i18n="chooseCar">Find a Volkswagen</h2>
-          </div>
-        </div>
-
-        <form id="vehicle-search-form" class="finder-card vehicle-search">
-          <label class="vehicle-search-field" for="model-select">
-            <span class="field-label" data-i18n="model">Model</span>
-            <select id="model-select" name="model" aria-label="Choose a Volkswagen model" data-i18n-aria="modelAria" required disabled>
-              <option value="" data-i18n="selectModelOption">Choose a model…</option>
-            </select>
-          </label>
-          <label class="vehicle-search-field" for="generation-select">
-            <span class="field-label" data-i18n="generation">Generation</span>
-            <select id="generation-select" name="generation" aria-label="Choose a generation" data-i18n-aria="generationAria" required disabled>
-              <option value="" data-i18n="selectGenerationOption">Choose a model first…</option>
-            </select>
-          </label>
-          <button id="search-button" class="search-button" type="submit" disabled>
-            <span data-i18n="findCar">Explore model</span><span class="button-arrow" aria-hidden="true">↗</span>
-          </button>
-        </form>
-        <p id="status-message" class="status-message" role="status" aria-live="polite" data-i18n="loadingCatalog">Loading catalog…</p>
-      </section>
-
-      <section id="vehicle-profile" class="vehicle-profile" aria-live="polite" hidden>
-        <div id="profile-content"></div>
-      </section>
-
-    </main>
+    <main id="main" tabindex="-1"></main>
 
     <footer id="site-footer" class="site-footer">
-      <a class="brand footer-brand" href="./">
-        <img class="brand-mark" src="images/vwlogo.webp" alt="" aria-hidden="true">
-        <span>VW<span class="brand-accent">Catalog</span></span>
-      </a>
-      <span class="footer-disclaimer" data-i18n="independentDisclaimer">VWCatalog is an independent guide and is not affiliated with or endorsed by Volkswagen AG. Volkswagen names and trademarks belong to their respective owners.</span>
-      <span data-i18n="footerLine">A growing guide to Volkswagen cars.</span>
-      <span class="footer-note" data-i18n="footerNote">Repair guides coming later</span>
+      <p class="footer-lead"><b>VWCatalog</b><br><span data-i18n="footerLead">A guide made for people who love Volkswagen.</span></p>
+      <div>
+        <p data-i18n="footerNote">A growing guide to Volkswagen cars. Repair guides coming later.</p>
+        <p data-i18n="disclaimer">VWCatalog is an independent guide and is not affiliated with or endorsed by Volkswagen AG. Volkswagen names and trademarks belong to their respective owners.</p>
+      </div>
     </footer>
   </body>
 </html>

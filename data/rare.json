@@ -1,0 +1,440 @@
+[
+  {
+    "id": "touareg-r50",
+    "name": "Touareg R50",
+    "years": "2007–2010",
+    "engine": "5.0 V10 TDI",
+    "power": 350,
+    "torque": 850,
+    "accel": 6.7,
+    "base": "touareg/touareg-1",
+    "kind": "suv",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Touareg",
+    "text": {
+      "en": [
+        "The third Volkswagen with the R badge, after the Golf and the Passat, and the first one with a diesel engine.",
+        "Volkswagen Individual took the V10 TDI and raised its torque to 850 Nm. The name comes from the engine size, 5.0 litres."
+      ],
+      "uk": [
+        "Третій Volkswagen зі значком R після Golf і Passat і перший із дизельним двигуном.",
+        "Підрозділ Volkswagen Individual узяв V10 TDI і підняв крутний момент до 850 Н·м. Назва походить від об’єму двигуна — 5,0 літра."
+      ],
+      "ru": [
+        "Третий Volkswagen со значком R после Golf и Passat и первый с дизельным двигателем.",
+        "Подразделение Volkswagen Individual взяло V10 TDI и подняло крутящий момент до 850 Н·м. Название происходит от объёма двигателя — 5,0 литра."
+      ]
+    }
+  },
+  {
+    "id": "passat-r36",
+    "name": "Passat R36",
+    "years": "2007–2010",
+    "engine": "3.6 VR6",
+    "power": 300,
+    "torque": 350,
+    "accel": 5.6,
+    "base": "passat/passat-b6",
+    "kind": "sedan",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Passat_(B6)",
+    "text": {
+      "en": [
+        "The fastest Passat of its generation, shown in Frankfurt in September 2007 and built by Volkswagen Individual.",
+        "The 3.6-litre VR6 works with 4Motion all-wheel drive. The saloon reaches 100 km/h in 5.6 seconds, the estate in 5.8."
+      ],
+      "uk": [
+        "Найшвидший Passat свого покоління. Його показали у Франкфурті у вересні 2007 року, а створив підрозділ Volkswagen Individual.",
+        "Двигун VR6 на 3,6 літра працює з повним приводом 4Motion. Седан розганяється до 100 км/год за 5,6 секунди, універсал — за 5,8."
+      ],
+      "ru": [
+        "Самый быстрый Passat своего поколения. Его показали во Франкфурте в сентябре 2007 года, а создало подразделение Volkswagen Individual.",
+        "Двигатель VR6 объёмом 3,6 литра работает с полным приводом 4Motion. Седан разгоняется до 100 км/ч за 5,6 секунды, универсал — за 5,8."
+      ]
+    }
+  },
+  {
+    "id": "phaeton",
+    "name": "Phaeton",
+    "years": "2002–2016",
+    "engine": "6.0 W12",
+    "power": 450,
+    "torque": 560,
+    "accel": 6.1,
+    "made": 84235,
+    "base": "phaeton/phaeton-1",
+    "kind": "sedan",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Phaeton",
+    "text": {
+      "en": [
+        "Volkswagen’s luxury saloon. In 14 years only 84,235 were built.",
+        "Ferdinand Piëch asked for a car that could drive all day at 300 km/h in 50 °C heat and still keep 22 °C inside. The figures here are for the top version with the W12 engine; there were also V6, V8, and V10 TDI versions."
+      ],
+      "uk": [
+        "Розкішний седан Volkswagen. За 14 років випустили лише 84 235 авто.",
+        "Фердинанд Піх вимагав, щоб авто могло цілий день їхати 300 км/год у спеку 50 °C і тримати в салоні 22 °C. Цифри тут — для найпотужнішої версії з двигуном W12. Були також V6, V8 і V10 TDI."
+      ],
+      "ru": [
+        "Роскошный седан Volkswagen. За 14 лет выпустили всего 84 235 автомобилей.",
+        "Фердинанд Пиех требовал, чтобы автомобиль мог весь день ехать 300 км/ч в жару 50 °C и держать в салоне 22 °C. Цифры здесь — для самой мощной версии с двигателем W12. Были также V6, V8 и V10 TDI."
+      ]
+    }
+  },
+  {
+    "id": "passat-w8",
+    "name": "Passat W8",
+    "years": "2001–2004",
+    "engine": "4.0 W8",
+    "power": 275,
+    "torque": 370,
+    "accel": 6.8,
+    "made": 11000,
+    "madeNote": "about",
+    "base": "passat/passat-b5",
+    "kind": "sedan",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Passat_(B5)",
+    "text": {
+      "en": [
+        "A Passat with eight cylinders in a W layout and standard 4Motion all-wheel drive.",
+        "Volkswagen used it to try out its W engines before the W12 of the Phaeton and the W16 of the Bugatti Veyron. Buyers did not take to it, and sales ended in 2004."
+      ],
+      "uk": [
+        "Passat із вісьмома циліндрами у W-подібному блоці та повним приводом 4Motion у базі.",
+        "На ньому Volkswagen випробовував W-двигуни перед W12 для Phaeton і W16 для Bugatti Veyron. Покупці модель не оцінили, і 2004 року її зняли з продажу."
+      ],
+      "ru": [
+        "Passat с восемью цилиндрами в W-образном блоке и полным приводом 4Motion в базе.",
+        "На нём Volkswagen испытывал W-двигатели перед W12 для Phaeton и W16 для Bugatti Veyron. Покупатели модель не оценили, и в 2004 году её сняли с продажи."
+      ]
+    }
+  },
+  {
+    "id": "touareg-w12",
+    "name": "Touareg W12",
+    "years": "2005–2010",
+    "engine": "6.0 W12",
+    "power": 450,
+    "torque": 600,
+    "accel": 5.9,
+    "made": 500,
+    "madeNote": "first",
+    "base": "touareg/touareg-1",
+    "kind": "suv",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Touareg",
+    "text": {
+      "en": [
+        "A Touareg with the twelve-cylinder engine of the Phaeton.",
+        "The first series, W12 Sport, was limited to 500 cars, and about 330 of them were meant for Saudi Arabia. Later the engine was sold without a limit."
+      ],
+      "uk": [
+        "Touareg із дванадцятициліндровим двигуном від Phaeton.",
+        "Першу серію W12 Sport обмежили 500 авто, і близько 330 із них призначалися для Саудівської Аравії. Згодом цей двигун продавали без обмежень."
+      ],
+      "ru": [
+        "Touareg с двенадцатицилиндровым двигателем от Phaeton.",
+        "Первую серию W12 Sport ограничили 500 автомобилями, и около 330 из них предназначались для Саудовской Аравии. Позже этот двигатель продавали без ограничений."
+      ]
+    }
+  },
+  {
+    "id": "golf-r32-iv",
+    "name": "Golf R32 (IV)",
+    "years": "2002–2004",
+    "engine": "3.2 VR6",
+    "power": 241,
+    "torque": 320,
+    "base": "golf/golf-iv",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4",
+    "text": {
+      "en": [
+        "The first Golf R and the first production car in the world with a dual-clutch DSG gearbox.",
+        "Volkswagen planned 5,000 cars, but demand was so high that production went on and the model also reached the USA and Australia."
+      ],
+      "uk": [
+        "Перший Golf серії R і перше серійне авто у світі з коробкою DSG із двома зчепленнями.",
+        "Volkswagen планував 5000 авто, але попит був такий, що випуск продовжили, а модель потрапила ще й до США та Австралії."
+      ],
+      "ru": [
+        "Первый Golf серии R и первый серийный автомобиль в мире с коробкой DSG с двумя сцеплениями.",
+        "Volkswagen планировал 5000 автомобилей, но спрос был таким, что выпуск продолжили, а модель попала ещё и в США и Австралию."
+      ]
+    }
+  },
+  {
+    "id": "golf-r32-v",
+    "name": "Golf R32 (V)",
+    "years": "2005–2008",
+    "engine": "3.2 VR6",
+    "power": 250,
+    "torque": 320,
+    "base": "golf/golf-v",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk5",
+    "text": {
+      "en": [
+        "The last Golf with a six-cylinder R engine: the following Golf R changed to a four-cylinder turbo.",
+        "For the USA, 5,000 cars were built, each with its number engraved on the steering wheel."
+      ],
+      "uk": [
+        "Останній «заряджений» Golf із шестициліндровим двигуном: наступний Golf R отримав чотирициліндровий турбомотор.",
+        "Для США випустили 5000 авто, і на кермі кожного вигравіювано його номер."
+      ],
+      "ru": [
+        "Последний «заряженный» Golf с шестицилиндровым двигателем: следующий Golf R получил четырёхцилиндровый турбомотор.",
+        "Для США выпустили 5000 автомобилей, и на руле каждого выгравирован его номер."
+      ]
+    }
+  },
+  {
+    "id": "beetle-rsi",
+    "name": "New Beetle RSi",
+    "years": "2001",
+    "engine": "3.2 VR6",
+    "power": 224,
+    "made": 250,
+    "base": "beetle/beetle-new",
+    "kind": "beetle",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_New_Beetle",
+    "text": {
+      "en": [
+        "A New Beetle with a VR6 engine, a six-speed gearbox, and 4Motion all-wheel drive.",
+        "It looks like the cars of the New Beetle Cup racing series. Only 250 were made."
+      ],
+      "uk": [
+        "New Beetle із двигуном VR6, шестиступеневою коробкою та повним приводом 4Motion.",
+        "Зовні він нагадує авто гоночної серії New Beetle Cup. Випустили лише 250 штук."
+      ],
+      "ru": [
+        "New Beetle с двигателем VR6, шестиступенчатой коробкой и полным приводом 4Motion.",
+        "Внешне он напоминает автомобили гоночной серии New Beetle Cup. Выпустили всего 250 штук."
+      ]
+    }
+  },
+  {
+    "id": "golf-rallye",
+    "name": "Golf Rallye",
+    "years": "1989",
+    "engine": "1.8 G60",
+    "power": 160,
+    "torque": 225,
+    "made": 5000,
+    "base": "golf/golf-ii",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+    "text": {
+      "en": [
+        "A road car built so that the Golf could enter Group A rallying.",
+        "It is easy to recognise by its box-shaped wheel arches and rectangular headlamps. It has a G60 supercharger and Syncro all-wheel drive, and cost about twice as much as a Golf GTI."
+      ],
+      "uk": [
+        "Дорожнє авто, створене, щоб Golf міг виступати в ралі групи A.",
+        "Його легко впізнати за кутастими розширеними арками та прямокутними фарами. Має компресор G60 і повний привід Syncro, а коштував приблизно вдвічі дорожче за Golf GTI."
+      ],
+      "ru": [
+        "Дорожный автомобиль, созданный, чтобы Golf мог выступать в ралли группы A.",
+        "Его легко узнать по угловатым расширенным аркам и прямоугольным фарам. Имеет компрессор G60 и полный привод Syncro, а стоил примерно вдвое дороже Golf GTI."
+      ]
+    }
+  },
+  {
+    "id": "golf-g60-limited",
+    "name": "Golf G60 Limited",
+    "years": "1989",
+    "engine": "1.8 16V G60",
+    "power": 210,
+    "torque": 252,
+    "made": 71,
+    "base": "golf/golf-ii",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+    "text": {
+      "en": [
+        "The most powerful Golf II, built by hand at Volkswagen Motorsport.",
+        "Only 71 were made, almost all with five doors. From outside it looks modest: a plain black grille with a blue detail and BBS wheels."
+      ],
+      "uk": [
+        "Найпотужніший Golf II, який збирали вручну у Volkswagen Motorsport.",
+        "Випустили лише 71 авто, майже всі п’ятидверні. Зовні він скромний: проста чорна решітка із синьою деталлю та диски BBS."
+      ],
+      "ru": [
+        "Самый мощный Golf II, который собирали вручную в Volkswagen Motorsport.",
+        "Выпустили всего 71 автомобиль, почти все пятидверные. Внешне он скромный: простая чёрная решётка с синей деталью и диски BBS."
+      ]
+    }
+  },
+  {
+    "id": "golf-country",
+    "name": "Golf Country",
+    "years": "1990–1991",
+    "engine": "1.8",
+    "power": 98,
+    "made": 7735,
+    "base": "golf/golf-ii",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+    "text": {
+      "en": [
+        "A Golf II raised for rough roads, long before crossovers became popular.",
+        "It was built together with Steyr-Daimler-Puch in Graz, Austria. It has 21 cm of ground clearance, Syncro all-wheel drive, and bull bars."
+      ],
+      "uk": [
+        "Golf II, піднятий для бездоріжжя задовго до моди на кросовери.",
+        "Його випускали разом зі Steyr-Daimler-Puch у Граці, Австрія. Має кліренс 21 см, повний привід Syncro та захисні дуги."
+      ],
+      "ru": [
+        "Golf II, поднятый для бездорожья задолго до моды на кроссоверы.",
+        "Его выпускали вместе со Steyr-Daimler-Puch в Граце, Австрия. Имеет клиренс 21 см, полный привод Syncro и защитные дуги."
+      ]
+    }
+  },
+  {
+    "id": "golf-gti-w12",
+    "name": "Golf GTI W12-650",
+    "years": "2007",
+    "engine": "6.0 W12 Biturbo",
+    "power": 650,
+    "made": 1,
+    "base": "golf/golf-v",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk5",
+    "text": {
+      "en": [
+        "A one-off Golf V with a twelve-cylinder engine behind the seats, shown at the GTI meeting at Wörthersee in May 2007.",
+        "It was built in eight weeks, and it really drives."
+      ],
+      "uk": [
+        "Єдиний у світі Golf V із дванадцятициліндровим двигуном за сидіннями. Його показали на GTI-зустрічі на Вертерзе у травні 2007 року.",
+        "Авто збудували за вісім тижнів, і воно справді їздить."
+      ],
+      "ru": [
+        "Единственный в мире Golf V с двенадцатицилиндровым двигателем за сиденьями. Его показали на GTI-встрече на Вёртерзе в мае 2007 года.",
+        "Автомобиль построили за восемь недель, и он действительно ездит."
+      ]
+    }
+  },
+  {
+    "id": "w12-nardo",
+    "name": "W12 Nardò",
+    "years": "2001",
+    "engine": "6.0 W12",
+    "power": 600,
+    "made": 5,
+    "madeNote": "prototypes",
+    "kind": "sports",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_W12",
+    "text": {
+      "en": [
+        "Volkswagen’s own supercar, designed by Giorgetto Giugiaro at Italdesign. It never went into production.",
+        "Five prototypes of the W12 family were built from 1997 to 2001. In 2002 an orange record car set a 24-hour speed record on the Nardò ring in Italy."
+      ],
+      "uk": [
+        "Власний суперкар Volkswagen, який намалював Джорджетто Джуджаро з Italdesign. До серії він не дійшов.",
+        "З 1997 до 2001 року збудували п’ять прототипів родини W12. У 2002 році помаранчеве рекордне авто встановило добовий рекорд швидкості на кільці Нардо в Італії."
+      ],
+      "ru": [
+        "Собственный суперкар Volkswagen, который нарисовал Джорджетто Джуджаро из Italdesign. До серии он не дошёл.",
+        "С 1997 по 2001 год построили пять прототипов семейства W12. В 2002 году оранжевый рекордный автомобиль установил суточный рекорд скорости на кольце Нардо в Италии."
+      ]
+    }
+  },
+  {
+    "id": "xl1",
+    "name": "XL1",
+    "years": "2013–2014",
+    "engine": "0.8 TDI Hybrid",
+    "power": 69,
+    "made": 250,
+    "kind": "sports",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_1-litre_car",
+    "text": {
+      "en": [
+        "A two-seat plug-in hybrid made to use as little fuel as possible: 0.9 litres per 100 km in the official test.",
+        "It weighs 795 kg and has a drag coefficient of only 0.186. Of the 250 cars, 200 went to customers, who were chosen by lottery."
+      ],
+      "uk": [
+        "Двомісний гібрид із зарядкою від мережі, створений, щоб витрачати якнайменше пального: 0,9 літра на 100 км за офіційним циклом.",
+        "Важить 795 кг, а коефіцієнт опору повітря — лише 0,186. Із 250 авто 200 призначалися покупцям, яких обирали жеребкуванням."
+      ],
+      "ru": [
+        "Двухместный гибрид с зарядкой от сети, созданный, чтобы тратить как можно меньше топлива: 0,9 литра на 100 км по официальному циклу.",
+        "Весит 795 кг, а коэффициент сопротивления воздуха — всего 0,186. Из 250 автомобилей 200 предназначались покупателям, которых выбирали жеребьёвкой."
+      ]
+    }
+  },
+  {
+    "id": "polo-r-wrc",
+    "name": "Polo R WRC",
+    "years": "2013–2014",
+    "engine": "2.0 TSI",
+    "power": 220,
+    "torque": 350,
+    "made": 2500,
+    "base": "polo/polo-6r",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk5",
+    "text": {
+      "en": [
+        "The road version of the Polo from the World Rally Championship, built to meet the rules of the series.",
+        "It came only with a six-speed manual gearbox."
+      ],
+      "uk": [
+        "Дорожня версія Polo з чемпіонату світу з ралі, випущена, щоб виконати правила серії.",
+        "Її пропонували лише з шестиступеневою механічною коробкою."
+      ],
+      "ru": [
+        "Дорожная версия Polo из чемпионата мира по ралли, выпущенная, чтобы выполнить правила серии.",
+        "Её предлагали только с шестиступенчатой механической коробкой."
+      ]
+    }
+  },
+  {
+    "id": "polo-g40",
+    "name": "Polo G40",
+    "years": "1987",
+    "engine": "1.3 G40",
+    "power": 113,
+    "made": 500,
+    "madeNote": "first",
+    "base": "polo/polo-ii",
+    "kind": "compact",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_Polo_Mk2",
+    "text": {
+      "en": [
+        "A small Polo coupé with a G-Lader supercharger.",
+        "The first batch of about 500 cars was made for the G40 Cup racing series, and most went to Volkswagen employees. Later the G40 became a regular model."
+      ],
+      "uk": [
+        "Маленьке купе Polo з компресором G-Lader.",
+        "Першу партію, близько 500 авто, випустили для гоночної серії G40 Cup, і більшість купили працівники Volkswagen. Згодом G40 став звичайною серійною моделлю."
+      ],
+      "ru": [
+        "Маленькое купе Polo с компрессором G-Lader.",
+        "Первую партию, около 500 автомобилей, выпустили для гоночной серии G40 Cup, и большинство купили сотрудники Volkswagen. Позже G40 стал обычной серийной моделью."
+      ]
+    }
+  },
+  {
+    "id": "sp2",
+    "name": "SP2",
+    "years": "1972–1975",
+    "engine": "1.7",
+    "power": 65,
+    "accel": 17.4,
+    "made": 10205,
+    "kind": "sports",
+    "source": "https://en.wikipedia.org/wiki/Volkswagen_SP2",
+    "text": {
+      "en": [
+        "A sports car developed and built in Brazil, almost unknown in Europe.",
+        "In 1973 the German magazine Hobby called it the most beautiful Volkswagen in the world. It was not fast: 100 km/h took 17.4 seconds."
+      ],
+      "uk": [
+        "Спортивне авто, яке розробили й випускали в Бразилії. У Європі його майже не знають.",
+        "У 1973 році німецький журнал Hobby назвав його найкрасивішим Volkswagen у світі. Швидким він не був: до 100 км/год розганявся за 17,4 секунди."
+      ],
+      "ru": [
+        "Спортивный автомобиль, который разработали и выпускали в Бразилии. В Европе его почти не знают.",
+        "В 1973 году немецкий журнал Hobby назвал его самым красивым Volkswagen в мире. Быстрым он не был: до 100 км/ч разгонялся за 17,4 секунды."
+      ]
+    }
+  }
+]
