@@ -17,12 +17,11 @@ The interface supports English, Ukrainian, and Russian. Wikipedia overviews use 
 
 VWCatalog is an independent guide and is not affiliated with or endorsed by Volkswagen AG. This notice clarifies the site's status but does not grant permission to use trademarks, logos, text, or photos; use materials only when you own the rights or have a license or permission.
 
-## API
+## Publishing
 
-- `GET /api/brands` — catalog makes.
-- `GET /api/models?brand=volkswagen` — Volkswagen models and generations.
-- `GET /api/vehicles/:id?language=en&generation=golf-v` — model overview, generations, vehicle category, and matching local gallery photos when present. A generation is required.
-- `GET /api/generations?model=golf` — generations for a model.
+The published site is static and needs no server. `npm run build` copies `public/` to `dist/` and adds `catalog.json` with models, generations, and the list of local photos. The browser loads model overviews from Wikipedia itself.
+
+GitHub Pages builds and publishes `dist/` after every push to `main`. For Cloudflare Pages, use the build command `npm run build` and the output directory `dist`.
 
 ## Sources and limitations
 
