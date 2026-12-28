@@ -56,7 +56,6 @@ const translations = {
     profileLoaded: "Model guide loaded.",
     couldNotLoadModels: "Could not load Volkswagen models. Please refresh and try again.",
     requestFailed: "Could not load model information. Please try again.",
-    modelNotFound: "That model is not in this Volkswagen catalog.",
     presentation: "ABOUT THE MODEL",
     overview: "Model overview",
     strengths: "ADVANTAGES",
@@ -110,7 +109,6 @@ const translations = {
     profileLoaded: "Довідку про модель завантажено.",
     couldNotLoadModels: "Не вдалося завантажити моделі Volkswagen. Оновіть сторінку й спробуйте ще раз.",
     requestFailed: "Не вдалося завантажити інформацію про модель. Спробуйте ще раз.",
-    modelNotFound: "Цієї моделі немає в каталозі Volkswagen.",
     presentation: "ПРО МОДЕЛЬ",
     overview: "Огляд моделі",
     strengths: "ПЕРЕВАГИ",
@@ -164,7 +162,6 @@ const translations = {
     profileLoaded: "Справка о модели загружена.",
     couldNotLoadModels: "Не удалось загрузить модели Volkswagen. Обновите страницу и попробуйте ещё раз.",
     requestFailed: "Не удалось загрузить информацию о модели. Попробуйте ещё раз.",
-    modelNotFound: "Этой модели нет в каталоге Volkswagen.",
     presentation: "О МОДЕЛИ",
     overview: "Обзор модели",
     strengths: "ПРЕИМУЩЕСТВА",
@@ -280,10 +277,7 @@ function setLanguage(language) {
 
 async function loadJson(url) {
   const response = await fetch(url);
-  if (!response.ok) {
-    const result = await response.json().catch(() => ({}));
-    throw new Error(result.error || translate("requestFailed"));
-  }
+  if (!response.ok) throw new Error(`${url} returned HTTP ${response.status}.`);
   return response.json();
 }
 
@@ -484,9 +478,19 @@ async function exploreModel(event) {
   searchButton.disabled = true;
   profileSection.hidden = true;
   setStatus("loadingProfile");
-  const generationQuery = `&generation=${encodeURIComponent(generation.id)}`;
   try {
-    currentProfile = await loadJson(`/api/vehicles/${encodeURIComponent(model.id)}?language=${encodeURIComponent(currentLanguage)}${generationQuery}`);
+    let presentationError = null;
+    const presentation = await getWikipediaSummary(model, currentLanguage).catch((error) => {
+      presentationError = error.message;
+      return null;
+    });
+    currentProfile = {
+      model,
+      selectedGeneration: generation,
+      presentation,
+      presentationError,
+      photos: [...generation.photos]
+    };
     const notes = loadEditorial(currentProfile.model.vehicleClass);
     currentProfile.advantages = notes.slice(0, 2);
     currentProfile.tradeoffs = notes.slice(2);
@@ -494,9 +498,9 @@ async function exploreModel(event) {
     profileSection.hidden = false;
     setStatus("profileLoaded");
     profileSection.scrollIntoView({ behavior: "smooth", block: "start" });
-  } catch (error) {
+  } catch {
     currentProfile = null;
-    setStatus(error.message === "Vehicle model not found." ? "modelNotFound" : "requestFailed", true);
+    setStatus("requestFailed", true);
   } finally {
     requestInProgress = false;
     searchButton.disabled = !modelSelect.value || !generationSelect.value;
@@ -506,7 +510,7 @@ async function exploreModel(event) {
 async function initialize() {
   setLanguage(localStorage.getItem("wheelcatalog-language") || "en");
   try {
-    models = await loadJson("/api/models?brand=volkswagen");
+    models = await loadJson("catalog.json");
     addListItems();
     setStatus("selectCar");
   } catch {
